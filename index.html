@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Table</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen flex items-center justify-center
+             bg-gradient-to-br from-sky-300 to-blue-800 w-full p-6 bg-no-repeat font-sans">
+
+    <div class=" w-full flex justify-center items-center flex-col gap-5 p-3 sm:p-0">
+
+        <h1 class="text-3xl text-white font-bold">Price Cards</h1>
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 w-full lg:w-6xl">
+
+            <!-- Basic -->
+            <div class="flex flex-col justify-between 
+                        bg-gradient-to-br from-sky-600 to-sky-900 text-white 
+                        rounded-br-[70px] rounded-tl-[70px] p-6 text-center 
+                        shadow-lg hover:-translate-y-2 hover:scale-105 transition 
+                        w-full h-135">
+
+                <h2 class="text-2xl sm:text-3xl font-semibold flex items-center justify-center gap-2">
+                    <i class="ri-star-line"></i> Basic
+                </h2>
+
+                <h3 class="text-4xl sm:text-5xl lg:text-6xl font-bold my-4">$99</h3>
+
+                <ul class="space-y-3 mx-auto w-fit text-left text-base sm:text-lg">
+                    <ul class="space-y-3 mx-auto w-fit text-left text-base sm:text-lg">
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> 10 Projects
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Email Support
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Basic Analytics
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Community Access
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300 line-through">
+                            <i class="ri-close-circle-line"></i> Daily Backups
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300 line-through">
+                            <i class="ri-close-circle-line"></i> Priority Support
+                        </li>
+                    </ul>
+                </ul>
+
+                <button class="mt-6 py-2 rounded-full bg-white text-blue-600 font-bold 
+                                 hover:bg-green-500 hover:text-white transition cursor-pointer">
+                    Buy Now
+                </button>
+            </div>
+
+            <!-- Pro -->
+            <div class="flex flex-col justify-between 
+                        bg-gradient-to-br from-purple-600 to-purple-900 text-white 
+                        rounded-br-[70px] rounded-tl-[70px] p-6 text-center 
+                        shadow-lg hover:-translate-y-2 hover:scale-105 transition 
+                        w-full h-135 overflow-hidden relative">
+
+                <span class="absolute -right-10 bg-green-600 text-xs px-10 py-1 rotate-45">
+                    BEST VALUE
+                </span>
+
+                <h2 class="text-2xl sm:text-3xl font-semibold flex justify-center items-center gap-2">
+                    <i class="ri-fire-line"></i> Pro
+                </h2>
+
+                <h3 class="text-4xl sm:text-5xl font-bold my-4">$199</h3>
+
+                <ul class="space-y-3 mx-auto w-fit text-left text-sm sm:text-base">
+                    <ul class="space-y-3 mx-auto w-fit text-left text-base sm:text-lg">
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> 50 Projects
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Priority Support
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Advanced Analytics
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Team Access
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Daily Backups
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300 line-through">
+                            <i class="ri-close-circle-line"></i> Dedicated Manager
+                        </li>
+                    </ul>
+                </ul>
+
+                <button class="mt-6 py-2 rounded-full bg-white text-purple-700 font-bold 
+                             hover:bg-green-500 hover:text-white transition cursor-pointer">
+                    Buy Now
+                </button>
+            </div>
+
+            <!-- Premium -->
+            <div class="flex flex-col justify-between 
+                        bg-gradient-to-br from-blue-600 to-blue-900 text-white 
+                        rounded-br-[70px] rounded-tl-[70px] p-6 text-center 
+                        shadow-lg hover:-translate-y-2 hover:scale-105 transition 
+                        w-full h-135">
+
+                <h2 class="text-2xl sm:text-3xl font-semibold flex justify-center items-center gap-2">
+                    <i class="ri-vip-crown-line"></i> Premium
+                </h2>
+
+                <h3 class="text-4xl sm:text-5xl font-bold my-4">$299</h3>
+
+                <ul class="space-y-3 mx-auto w-fit text-left text-sm sm:text-base">
+                    <ul class="space-y-3 mx-auto w-fit text-left text-base sm:text-lg">
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Unlimited Projects
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> 24/7 Support
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Full Analytics
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Dedicated Manager
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> Daily Backups
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-checkbox-circle-fill text-lg text-green-400"></i> API Access
+                        </li>
+                    </ul>
+                </ul>
+
+                <button class="mt-6 py-2 rounded-full bg-white text-blue-600 font-bold 
+                             hover:bg-green-500 hover:text-white transition cursor-pointer">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+
+        <footer class="text-center text-sm text-white font-bold w-full">
+            Made with ❤️ using TailwindCSS
+        </footer>
+    </div>
+
+</body>
+
+</html>
